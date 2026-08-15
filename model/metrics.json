@@ -1,0 +1,6 @@
+{
+    "model": "Random Forest Regressor",
+    "mae": 5203.93,
+    "rmse": 5787.36,
+    "r2_score": -0.6366
+}
